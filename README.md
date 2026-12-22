@@ -60,7 +60,7 @@ The system enforces a clean separation of concerns, utilizing Factory Methods fo
 
 ## Project Structure
 ```text
-Delivery-Management-System/
+Courier-Management/
 ├── xml/                     # XML database files & system configuration
 ├── PL/                      # Presentation Layer (WPF)
 │   ├── MainWindow.xaml      # Admin Dashboard / Entry Point
@@ -94,11 +94,11 @@ Delivery-Management-System/
 1. Clone the repository:
    
 ```sh
-   git clone [https://github.com/ori-levental/Delivery-Management-System.git](https://github.com/ori-levental/Delivery-Management-System.git)
+   git clone https://github.com/ori-levental/Courier-Management.git
    ```
 2. Navigate to the project directory:
    ```sh
-   cd Delivery-Management-System
+   cd Courier-Management
    ```
 3. Build the solution to restore dependencies:
    ```sh
